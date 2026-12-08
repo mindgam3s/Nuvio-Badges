@@ -602,7 +602,7 @@
       "id": "edition-extended",
       "groupId": "editions",
       "name": "Extended Edition",
-      "pattern": "(?i)(?<![a-z0-9])extended[\\s._-]*(?:cut|edition)(?![a-z0-9])",
+      "pattern": "(?i)(?<![a-z0-9])extended[\\s._-]*(?:cut|edition)?(?![a-z0-9])",
       "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/edition-tags/extended-cut.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
