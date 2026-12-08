@@ -394,7 +394,7 @@
       "id": "acodec-dts",
       "groupId": "audio-codec",
       "name": "DTS",
-      "pattern": "(?i)\\bdts\\b(?![ \\s._:-]*(hd|x|ma|es|hra))",
+      "pattern": "(?i)^(?!.*\\bDTS[-:])\\b.*\\bDTS\\b",
       "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/audio-tags/dts.png?v=3",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
