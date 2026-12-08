@@ -5,7 +5,7 @@
       "groupId": "hero",
       "name": "Cached Stream",
       "pattern": "(?is)^(?!.*(?:\\b(rd|realdebrid|real[\\s._-]*debrid)\\b|(?:\\[ad\\b[^\\]]*\\]|(?<![a-z0-9])ad\\+|\\ball[\\s._-]*debrid\\b)|(?:\\[pm\\b[^\\]]*\\]|(?<![a-z0-9])pm\\+|\\bpremiumize\\b)|(?:\\[tb\\b[^\\]]*\\]|(?<![a-z0-9])tb\\+|\\btorbox\\b)|(?:\\[dl\\b[^\\]]*\\]|(?<![a-z0-9])dl\\+|\\bdebrid[\\s._-]*link|debridlink\\b))).*?\\b(cached|instant|debrid)\\b",
-      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/special/cached.png",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/special-tags/cached.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#00000000",
