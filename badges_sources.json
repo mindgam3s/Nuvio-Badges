@@ -31,7 +31,7 @@
       "groupId": "source",
       "name": "TC",
       "pattern": "(?is)^(?!.*(?:(?<![a-z0-9])(?:(?:bd|uhd)?remux|blu[\\s._-]?ray|bdrip|brrip|bdmux|web[\\s._-]?dl(?:mux)?|webdl|web[\\s._-]?rip|dvd[\\s._-]?(?:rip|mux)|dvdrip|(?:hdtv|pdtv|sdtv|dsr)|hd[\\s._-]?tv|tvrip)(?![a-z0-9])|(?<![a-z0-9])(?<!hc[\\s._-]?)(?<!hardcoded[\\s._-]?)hd[\\s._-]?rip(?![a-z0-9])|(?<![a-z0-9])(?:hc[\\s._-]?hd[\\s._-]?rip|hardcoded[\\s._-]?hd[\\s._-]?rip|hardcoded)(?![a-z0-9])|(?<![a-z0-9])(?:screener|dvd[\\s._-]?scr(?:eener)?|(?-i:SCR))(?![a-z0-9]))).*?(?<![a-z0-9])(?:telecine|hd[\\s._-]?tc|(?-i:TC))(?![a-z0-9])",
-      "imageURL": "hhttps://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/release-tags/telecine.png",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/release-tags/telecine.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#00000000",
