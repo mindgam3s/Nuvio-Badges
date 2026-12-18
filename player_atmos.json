@@ -247,6 +247,36 @@
       "isEnabled": true,
       "type": "filter"
     },
+
+
+    {
+      "id": "audio-atmos-truehd-1l",
+      "groupId": "audio-codec",
+      "name": "Atmos TrueHD (single line)",
+      "pattern": "(?is)^(?=.*(?<![a-z0-9])atmos(?![a-z]))(?=.*(?<![a-z0-9])(?:truehd|true[\\s._-]*hd)(?![a-z])).*",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/combined-tags/truehd-dv.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
+      "id": "audio-atmos-ddp-1l",
+      "groupId": "audio-codec",
+      "name": "Atmos Digital+ (single line)",
+      "pattern": "(?is)^(?!.*(?:(?<![a-z0-9])(?:truehd|true[\\s._-]*hd)(?![a-z])))(?=.*(?:(?<![a-z0-9])atmos(?![a-z])|(?<![a-z0-9])ddpa\\d?(?![a-z])))(?=.*(?:(?<![a-z0-9])(?:ddp|dd\\+|dolby[\\s._-]*digital[\\s._-]*plus|e-?ac-?3)(?![a-z+])|(?<![a-z0-9])ddpa\\d?(?![a-z]))).*",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/combined-tags/ddplus-dv.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter"
+    },
+
+
     {
       "id": "acodec-atmos-1l",
       "groupId": "audio-codec",
