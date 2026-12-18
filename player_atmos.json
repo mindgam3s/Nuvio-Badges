@@ -251,7 +251,7 @@
       "id": "acodec-atmos-1l",
       "groupId": "audio-codec",
       "name": "Dolby Atmos (single line)",
-      "pattern": "(?i)\\bAtmos\\b",
+      "pattern": "(?is)^(?!.*(?:(?<![a-z0-9])(?:truehd|true[\\s._-]*hd)(?![a-z])|(?<![a-z0-9])(?:ddp|dd\\+|dolby[\\s._-]*digital[\\s._-]*plus|e-?ac-?3)(?![a-z+])|(?<![a-z0-9])ddpa\\d?(?![a-z])|(?<![a-z0-9])(?:dv|dovi|dolby[\\s._-]*vision)(?![a-z0-9]))).*?(?<![a-z0-9])atmos(?![a-z])",
       "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/audio-tags/dolby-atmos.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
