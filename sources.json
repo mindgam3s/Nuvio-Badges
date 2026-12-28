@@ -14,6 +14,19 @@
       "type": "filter"
     },
     {
+      "id": "hero-unreleased",
+      "groupId": "hero",
+      "name": "Unreleased",
+      "pattern": "((?i).*no digital release data.*",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/special-tags/unreleased-ger.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
       "id": "source-scr",
       "groupId": "source",
       "name": "SCR",
@@ -602,7 +615,7 @@
       "id": "edition-theatrical",
       "groupId": "editions",
       "name": "Theatrical Cut",
-      "pattern": "(?i)\\b(theatrical[\\s._-]*(cut|edition)?|thtr)\\b",
+      "pattern": "(?i)^(?!.*\\bno digital release data).*\\b(theatrical[\\s._-]*(cut|edition)?|thtr)\\b",
       "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/edition-tags/theatrical-cut.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
