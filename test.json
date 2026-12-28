@@ -17,7 +17,7 @@
       "id": "hero-unreleased",
       "groupId": "hero",
       "name": "Unreleased",
-      "pattern": "(?i).*theatrical.*",
+      "pattern": "(?i).*no.*digital.*release.*data.*",
       "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/special-tags/unreleased-ger.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
